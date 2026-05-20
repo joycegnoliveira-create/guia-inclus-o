@@ -109,5 +109,7 @@ temp/
 .webdev/
 .codex-tools/
 
-# Manus version file (auto-generated, not part of source)
-client/public/__manus__/version.json
+# Manus / sandbox artifacts
+.manus-logs/
+.project-config.json
+client/public/__manus__/
